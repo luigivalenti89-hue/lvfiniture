@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LV Finiture d'Interni | Artigiano Milano</title>
+<meta name="description" content="Artigiano specializzato in finiture d'interni, cartongesso e rivestimenti in resina a Milano e provincia. 20 anni di esperienza.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f1ea;
+    color: #333;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.hero {
+    background: #e8e1d8;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background-color: #7a8f7a;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: #657865;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.reviews {
+    background: #e0d7cc;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #7a8f7a;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>LV 🇮🇹 Finiture d'Interni</h1>
+    <p>Artigiano specializzato a Milano e provincia</p>
+    <p>20 anni di esperienza in cartongesso, resina e decorazioni d'arredo</p>
+    <a class="btn" href="https://wa.me/393494656074" target="_blank">WhatsApp</a>
+    <a class="btn" href="#preventivo">Richiedi Preventivo</a>
+</section>
+
+<section>
+<h2>Chi Sono</h2>
+<p>
+Mi chiamo Luigi, ho 36 anni e sono un artigiano specializzato in finiture d’interni a Milano e provincia.
+Faccio questo lavoro da oltre vent’anni seguendo la tradizione di famiglia, imparando il mestiere da mio padre e da mio nonno.
+La mia passione è la decorazione d’interni e la realizzazione di finiture di pregio, curate nei minimi dettagli.
+Ogni lavoro lo seguo personalmente: sono io il titolare e sono io a realizzarlo.
+Pulizia, precisione e rispetto delle tempistiche sono alla base del mio modo di lavorare.
+</p>
+</section>
+
+<section>
+<h2>Servizi</h2>
+<ul>
+<li>Finiture d’interni ed esterni</li>
+<li>Decorazioni d’arredo</li>
+<li>Rivestimenti in resina</li>
+<li>Opere in cartongesso</li>
+<li>Ristrutturazioni leggere</li>
+</ul>
+</section>
+
+<section>
+<h2>Galleria Lavori</h2>
+<div class="gallery">
+<img src="images/foto1.jpg">
+<img src="images/foto2.jpg">
+<img src="images/foto3.jpg">
+<img src="images/foto4.jpg">
+</div>
+</section>
+
+<section class="reviews">
+<h2>Recensioni Clienti</h2>
+<p>⭐⭐⭐⭐⭐ “Professionalità, precisione e grande cura nei dettagli.”</p>
+<p>⭐⭐⭐⭐⭐ “Lavoro impeccabile e rispetto delle tempistiche.”</p>
+<p><a href="https://www.google.com/search?q=luigi+valenti+finiture+dinterni#mpd=~3596984988800017977/customers/reviews" target="_blank">Leggi tutte le recensioni su Google</a></p>
+</section>
+
+<section id="preventivo">
+<h2>Richiedi un Preventivo</h2>
+<form action="https://formspree.io/f/tuoID" method="POST">
+<input type="text" name="nome" placeholder="Nome" required>
+<input type="tel" name="telefono" placeholder="Telefono" required>
+<textarea name="messaggio" placeholder="Descrivi il lavoro"></textarea>
+<button class="btn" type="submit">Invia richiesta</button>
+</form>
+</section>
+
+<a class="whatsapp-float" href="https://wa.me/393494656074" target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
